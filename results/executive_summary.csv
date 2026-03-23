@@ -1,0 +1,7 @@
+metric,value
+Naive post-score gap,12.284307234186102
+Average gain (control),-0.14900071438260193
+Average gain (treatment),4.254320943818427
+Gain DID estimate,4.403321658201029
+RDD local treatment estimate,0.1580230615712257
+Mean estimated true effect,4.988796139824855
